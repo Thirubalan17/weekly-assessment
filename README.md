@@ -1,3 +1,4 @@
+
 # Week 1 Assessment - Data Analysis
 
 ## Setup Steps
@@ -12,3 +13,4 @@
 - An outer join with departments.csv revealed that the Legal department has 0 employees.
 - Employee compensation trends upward alongside employee IDs, peaking in the IT team.
 - NumPy vectorized broadcasting and dot products calculated weighted student scores efficiently.
+

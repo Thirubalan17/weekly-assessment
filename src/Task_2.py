@@ -12,7 +12,7 @@ api_key = os.getenv("API_KEY")
 employees = []
 high_earners = []
 
-with open("data/employees.csv", mode="r", encoding="utf-8", newline="") as f:
+with open("../data/employees.csv", mode="r", encoding="utf-8", newline="") as f:
     reader = csv.DictReader(f)
     fieldnames = reader.fieldnames or []
 
@@ -21,10 +21,10 @@ with open("data/employees.csv", mode="r", encoding="utf-8", newline="") as f:
         if float(row["salary"]) > 50000:
             high_earners.append(row)
 
-with open("data/employees.json", mode="w", encoding="utf-8") as f:
+with open("../data/employees.json", mode="w", encoding="utf-8") as f:
     json.dump(employees, f, indent=4)
 
-with open("data/high_earners.csv", mode="w", encoding="utf-8", newline="") as f:
+with open("../data/high_earners.csv", mode="w", encoding="utf-8", newline="") as f:
     writer = csv.DictWriter(f, fieldnames=fieldnames)
     writer.writeheader()
     writer.writerows(high_earners)
@@ -55,7 +55,7 @@ try:
         })
 
     ## Save parsed result to users.json
-    with open("data/users.json", mode="w", encoding="utf-8") as f:
+    with open("../data/users.json", mode="w", encoding="utf-8") as f:
         json.dump(parsed_users, f, indent=4)
 
     ## Handle 404 on /users/9999
