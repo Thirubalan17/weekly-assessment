@@ -22,7 +22,7 @@ weights = np.array([0.3, 0.3, 0.4])
 
 
 # Pandas Loading data and removing duplicates
-df = pd.read_csv("data/employees.csv")
+df = pd.read_csv("../data/employees.csv")
 ## df.info()
 df.describe()
 df.iloc[0]                       
@@ -42,7 +42,7 @@ summary = df.groupby("department").agg(
 c = summary.set_index("department")["headcount"]
 print(f"Headcount: Sales {c['Sales']} | HR {c['HR']} | IT {c['IT']} | Finance {c['Finance']}")
 
-depts = pd.read_csv("data/departments.csv")
+depts = pd.read_csv("../data/departments.csv")
 inner_m = pd.merge(df, depts, on="department", how="inner")
 left_m = pd.merge(df, depts, on="department", how="left")
 outer_m = pd.merge(df, depts, on="department", how="outer")
@@ -57,7 +57,7 @@ plt.title("Average Salary by Department")
 plt.xlabel("Department")
 plt.ylabel("Salary")
 plt.legend()
-plt.savefig("reports/bar.png")
+plt.savefig("../reports/bar.png")
 plt.clf()
 
 ## Histogram: Salary Distribution
@@ -66,7 +66,7 @@ plt.title("Salary Distribution")
 plt.xlabel("Salary")
 plt.ylabel("Count")
 plt.legend()
-plt.savefig("reports/hist.png")
+plt.savefig("../reports/hist.png")
 plt.clf()
 
 ## Scatter Plot: Employee ID vs Salary
@@ -75,7 +75,7 @@ plt.title("Id vs Salary")
 plt.xlabel(" (Years)")
 plt.ylabel("Salary")
 plt.legend()
-plt.savefig("reports/scatter.png")
+plt.savefig("../reports/scatter.png")
 plt.clf()
 
 ## Line Chart: Maximum Salary by Department
@@ -84,5 +84,5 @@ plt.title("Max Salary by Department")
 plt.xlabel("Department")
 plt.ylabel("Max Salary")
 plt.legend()
-plt.savefig("reports/line.png")
+plt.savefig("../reports/line.png")
 plt.clf()
