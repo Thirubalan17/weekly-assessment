@@ -2,7 +2,7 @@ import csv
 
 # Reading data from employees.csv
 employees = []
-with open("employees.csv", mode="r", encoding="utf-8") as file:
+with open("../data/employees.csv", mode="r", encoding="utf-8") as file:
     for row in csv.DictReader(file):
         row["id"] = int(row["id"])
         row["salary"] = int(row["salary"])
