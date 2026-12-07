@@ -5,6 +5,7 @@
 3. Run each script: `python src/Task_1.py` for Task 1
 4. Run each script: `python src/Task_2.py` for Task 2
 5. Run each script: `python src/Task_3.py` for Task 3
+6. Run each script: `python notebooks/analysis.ipynb` for Task 4
 
 ## Summary of Findings
 - IT has the highest headcount (3) and highest average salary among all departments.
