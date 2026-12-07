@@ -1,11 +1,12 @@
 # Week 1 Assessment
 ## Setup Steps
 1. Create a virtual environment: `python -m venv .venv`
-2. Activate it and install packages: `pip install -r requirements.txt`
-3. Run each script: `python src/Task_1.py` for Task 1
-4. Run each script: `python src/Task_2.py` for Task 2
-5. Run each script: `python src/Task_3.py` for Task 3
-6. Run each script: `python notebooks/analysis.ipynb` for Task 4
+2. Activate it: ./venv/bin/Activate.ps1 and install packages: `pip install -r requirements.txt`
+3. Navigate to source folder: cd src
+4. Run each script: `python Task_1.py` for Task 1
+5. Run each script: `python Task_2.py` for Task 2
+6. Run each script: `python Task_3.py` for Task 3
+7.Navigate to notebooks/analysis.ipynb and run all for Task_4
 
 ## Summary of Findings
 - IT has the highest headcount (3) and highest average salary among all departments.
